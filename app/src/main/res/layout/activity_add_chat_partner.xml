@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/addChatPartnerMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvAddPartnerTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Add Chat Partner"
+        android:textColor="#202D42"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAddPartnerInstructions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Enter the email address of the person you want to chat with."
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/tvAddPartnerTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/etPartnerEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:hint="Partner's email address"
+        android:inputType="textEmailAddress"
+        android:minHeight="52dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="#202D42"
+        android:textColorHint="#888888"
+        android:textSize="15sp"
+        android:background="@drawable/bg_message_input"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/tvAddPartnerInstructions"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnFindPartner"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="20dp"
+        android:text="Find Partner"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_primary_button"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/etPartnerEmail"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnCancelAddPartner"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="10dp"
+        android:text="Cancel"
+        android:textColor="#202D42"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_secondary_button"
+        android:backgroundTint="@null"
+        app:layout_constraintTop_toBottomOf="@id/btnFindPartner"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
